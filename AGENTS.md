@@ -1,0 +1,1 @@
+- Déploiement et exploitation de l'app (Forge Dernier Cri, Dokploy) : `docs/deploiement.md`. Lire avant d'intervenir sur l'app hébergée.
