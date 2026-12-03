@@ -37,7 +37,8 @@ Noms seulement ; valeurs dans Dokploy.
 - 2026-12-02 : migration depuis Scalingo (`dc-url-shortener`). Gel du web Scalingo, import des données
   (12 liens, 11 utilisateurs, 10 visites) par une Schedule temporaire, supprimée. App en ligne sur
   `kutt.dcri.io`.
-- **Reste à faire** : l'apex `dcri.io` (ALIAS DNSimple vers Scalingo, TTL réduit à 60 s) n'est pas
-  basculé : Backstage ne réserve que des sous-domaines, et les liens courts existants sont sur
-  `dcri.io`. Arrêt de l'app Scalingo, après quelques jours sans retour en arrière et un dernier export
-  gardé hors de Scalingo. Monitor Oh Dear.
+- 2026-12-03 : enregistrement apex `dcri.io` (ALIAS DNSimple vers Scalingo) retiré. Les anciens liens
+  `dcri.io/xxxxxx` sont abandonnés (décision assumée) ; seuls les liens `kutt.dcri.io/xxxxxx` fonctionnent.
+  Aucun export des données de Scalingo n'est conservé (décision de l'utilisateur).
+- **Reste à faire** : suppression de l'app Scalingo `dc-url-shortener` et de ses addons (web à 0 depuis
+  le 2026-12-02). Monitor Oh Dear sur `kutt.dcri.io`.
